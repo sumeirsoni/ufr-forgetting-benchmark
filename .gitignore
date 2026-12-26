@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pt
+*.ckpt
+.DS_Store
+.venv/
+checkpoints/
+*.egg-info/
+build/
+dist/
